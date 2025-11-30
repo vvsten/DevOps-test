@@ -1,0 +1,7 @@
+[Unit]
+Description=Monitor test process
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/monitor_test.sh
